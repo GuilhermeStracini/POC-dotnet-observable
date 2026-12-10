@@ -1,4 +1,4 @@
 theme: jekyll-theme-cayman
-title: PoC .NET - template
-description: 🔬 Proof of Concept template repository for .NET
+title: PoC .NET - Observable
+description: 🔬 Proof of Concept exploring IObservable<T>, IObserver<T> and Rx.NET in .NET
 show_downloads: true

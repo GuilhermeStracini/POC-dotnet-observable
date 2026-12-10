@@ -23,6 +23,6 @@
     <Using Include="Xunit" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\..\Src\POCTemplate\POCTemplate.csproj" />
+    <ProjectReference Include="..\..\Src\POCDotNetObservable\POCDotNetObservable.csproj" />
   </ItemGroup>
 </Project>
