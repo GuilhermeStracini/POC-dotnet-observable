@@ -16,7 +16,7 @@ The PoC is a small console app with three demos, each backed by unit tests that 
 
 ### Prerequisites
 
-- [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0)
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
 ### Running
 
@@ -81,7 +81,7 @@ dotnet test
 
 ## Resources
 
-- [.NET API reference for `IObservable<T>`](https://learn.microsoft.com/en-us/dotnet/api/system.iobservable-1?view=net-9.0)
+- [.NET API reference for `IObservable<T>`](https://learn.microsoft.com/en-us/dotnet/api/system.iobservable-1?view=net-10.0)
 - [Observer design pattern – Microsoft Docs](https://learn.microsoft.com/en-us/dotnet/standard/events/observer-design-pattern)
 - [CodeProject – Observer C# pattern with IObservable and IObserver](https://www.codeproject.com/Tips/872481/Observer-Csharp-Pattern-with-IObservable-and-IObse)
 - [Intro to Rx – Creating observable sequences](https://introtorx.com/chapters/creating-observable-sequences)
